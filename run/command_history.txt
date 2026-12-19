@@ -1,0 +1,5 @@
+/give @s bountyofthesea:example_block
+/give @s bountyofthesea:resource_rod
+/item
+/give @s
+/give @s bountyofthesea:resource_rod

@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 536,
+      "minecraft:time_since_rest": 3641,
+      "minecraft:walk_one_cm": 5484,
+      "minecraft:total_world_time": 2702,
+      "minecraft:leave_game": 5,
+      "minecraft:fly_one_cm": 13956,
+      "minecraft:crouch_one_cm": 339,
+      "minecraft:sneak_time": 52,
+      "minecraft:play_time": 2629,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 2629
+    },
+    "minecraft:picked_up": {
+      "minecraft:leather": 1
+    },
+    "minecraft:used": {
+      "bountyofthesea:resource_rod": 14,
+      "bountyofthesea:example_block": 2
+    }
+  },
+  "DataVersion": 4790
+}

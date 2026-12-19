@@ -2,6 +2,7 @@
   "itemGroup.bountyofthesea": "Example Mod Tab",
   "block.bountyofthesea.example_block": "Example Block",
   "item.bountyofthesea.example_item": "Example Item",
+  "item.bountyofthesea.resource_rod": "Resource Rod",
 
   "bountyofthesea.configuration.title": "Bounty of the Sea Configs",
   "bountyofthesea.configuration.section.bountyofthesea.common.toml": "Bounty of the Sea Configs",

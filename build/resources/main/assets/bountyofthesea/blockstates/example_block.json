@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "bountyofthesea:block/example_block"
+    }
+  }
+}

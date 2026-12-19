@@ -1,0 +1,8 @@
+// 26.1.2	2026-12-18T17:19:02.801281127	Model Definitions - bountyofthesea
+01873ad0506e74c7096c63cd457778b5b4d2c862 assets/bountyofthesea/blockstates/example_block.json
+fccb2c8b694f182482ba4a3bd84b0a91e4b33f48 assets/bountyofthesea/items/example_block.json
+8a1f8bffb58ca092d3340ac4876c0c59e7d6dc7f assets/bountyofthesea/items/example_item.json
+36dda2398f850b18a8aac8ec239bf1387a02ddc6 assets/bountyofthesea/items/resource_rod.json
+6a6d80fb4dc7bee37ee6c72af2da4461e387de36 assets/bountyofthesea/models/block/example_block.json
+37ab62ca5aab27ce9fc543f0f749ef1edee8ce17 assets/bountyofthesea/models/item/example_item.json
+077a532412cbef4d436edf7d1272561e4fc1f6f8 assets/bountyofthesea/models/item/resource_rod.json
